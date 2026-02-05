@@ -92,7 +92,7 @@ const Hero = () => {
               className="bg-white/10 hover:bg-white/20 text-white border-2 border-white/60 hover:border-white text-base sm:text-lg px-6 py-5 sm:px-8 sm:py-6 backdrop-blur-sm transition-all duration-300"
             >
               <a
-                href="https://wa.me/5517996777841"
+                href="https://wa.me/5517997528116"
                 target="_blank"
                 rel="noopener noreferrer"
               >

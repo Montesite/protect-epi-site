@@ -7,9 +7,15 @@ const Contact = () => {
   const contactInfo = [
     {
       icon: Phone,
-      label: "Telefone",
-      value: "(17) 99677-7841",
-      link: "tel:+5517996777841",
+      label: "Telefone Fixo",
+      value: "(17) 3206-7413",
+      link: "tel:+551732067413",
+    },
+    {
+      icon: Phone,
+      label: "WhatsApp",
+      value: "(17) 99752-8116 / (17) 99677-7841",
+      link: "https://wa.me/5517997528116",
     },
     {
       icon: Mail,
@@ -104,7 +110,7 @@ const Contact = () => {
                     className="bg-accent hover:bg-accent/90 text-white shadow-md hover:shadow-glow transition-all duration-300"
                   >
                     <a
-                      href="https://wa.me/5517996777841"
+                      href="https://wa.me/5517997528116"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
