@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Clock } from "lucide-react";
+import { Mail, Phone, MapPin, Clock, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import partnershipImg from "@/assets/partnership.jpg";
@@ -34,6 +34,12 @@ const Contact = () => {
       label: "Horário",
       value: "Segunda a sexta: 08:00 às 18:00",
       link: null,
+    },
+    {
+      icon: Instagram,
+      label: "Instagram",
+      value: "@epprotectepis",
+      link: "https://www.instagram.com/epprotectepis",
     },
   ];
 
